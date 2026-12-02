@@ -59,7 +59,6 @@ chisel/
   generated/                 Elaborated Verilog (FPGA config)
   generated_asic/            Elaborated Verilog (ASIC config, SRAM macros)
   vivado/                    Block-design + simulation TCL for ZCU104
-  pd/                        Innovus place-and-route scripts
   picorv32_src/              Vendored PicoRV32 core
 rennrv_sim/
   dnn/                       Layer descriptors for the evaluated networks
